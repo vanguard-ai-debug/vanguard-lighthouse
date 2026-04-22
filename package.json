@@ -1,0 +1,16 @@
+{
+    "name": "lighthouse-runner",
+    "version": "1.0.0",
+    "description": "Lighthouse runner for performance testing",
+    "main": "lighthouse_runner.js",
+    "type": "module",
+    "scripts": {
+        "install-chrome": "npx puppeteer browsers install chrome"
+    },
+    "dependencies": {
+        "lighthouse": "^12.6.1",
+        "puppeteer": "^24.10.0",
+        "chrome-launcher": "^1.2.0",
+        "node-fetch": "^3.3.2"
+    }
+} 
